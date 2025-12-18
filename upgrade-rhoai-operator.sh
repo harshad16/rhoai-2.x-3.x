@@ -1,6 +1,10 @@
 #!/bin/bash
 
 ################################################################################
+# DISCLAIMER: This script is for Red Hat internal use only
+################################################################################
+
+################################################################################
 # RHOAI Operator Upgrade Script (2.x to 3.x)
 # 
 # Purpose: Stop all notebooks and upgrade RHOAI operator from 2.x to 3.x
@@ -26,6 +30,7 @@ YELLOW='\033[1;33m'
 BLUE='\033[0;34m'
 CYAN='\033[0;36m'
 MAGENTA='\033[0;35m'
+BOLD='\033[1m'
 NC='\033[0m' # No Color
 
 # Configuration variables
@@ -608,6 +613,11 @@ display_next_steps() {
 ################################################################################
 
 main() {
+    echo -e "${RED}${BOLD}################################################################################${NC}"
+    echo -e "${RED}${BOLD}# DISCLAIMER: This script is for Red Hat internal use only${NC}"
+    echo -e "${RED}${BOLD}################################################################################${NC}"
+    echo ""
+    
     print_header "RHOAI Operator Upgrade Script (2.x to 3.x)"
     echo -e "${CYAN}This script will:${NC}"
     echo -e "  1. Stop all notebooks in namespace: ${YELLOW}$NAMESPACE${NC}"

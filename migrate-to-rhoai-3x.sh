@@ -1,6 +1,10 @@
 #!/bin/bash
 
 ################################################################################
+# DISCLAIMER: This script is for Red Hat internal use only
+################################################################################
+
+################################################################################
 # RHOAI 2.x to 3.x Migration Script
 # 
 # Purpose: Migrate existing workbenches from RHOAI 2.x to 3.x
@@ -28,6 +32,7 @@ GREEN='\033[0;32m'
 YELLOW='\033[1;33m'
 BLUE='\033[0;34m'
 CYAN='\033[0;36m'
+BOLD='\033[1m'
 NC='\033[0m' # No Color
 
 # Configuration variables
@@ -653,6 +658,11 @@ verify_migration() {
 ################################################################################
 
 main() {
+    echo -e "${RED}${BOLD}################################################################################${NC}"
+    echo -e "${RED}${BOLD}# DISCLAIMER: This script is for Red Hat internal use only${NC}"
+    echo -e "${RED}${BOLD}################################################################################${NC}"
+    echo ""
+    
     print_header "RHOAI 2.x to 3.x Migration Script"
     echo -e "${CYAN}This script will:${NC}"
     echo -e "  1. Migrate existing notebooks (Jupyter, Code-Server, RStudio) to 3.x"

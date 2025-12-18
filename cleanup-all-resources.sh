@@ -1,6 +1,10 @@
 #!/bin/bash
 
 ################################################################################
+# DISCLAIMER: This script is for Red Hat internal use only
+################################################################################
+
+################################################################################
 # RHOAI Migration Testing Cleanup Script
 # 
 # Purpose: Clean up all resources created during RHOAI 2.x to 3.x migration testing
@@ -25,6 +29,7 @@ YELLOW='\033[1;33m'
 BLUE='\033[0;34m'
 CYAN='\033[0;36m'
 MAGENTA='\033[0;35m'
+BOLD='\033[1m'
 NC='\033[0m' # No Color
 
 # Configuration variables
@@ -425,6 +430,11 @@ verify_cleanup() {
 ################################################################################
 
 main() {
+    echo -e "${RED}${BOLD}################################################################################${NC}"
+    echo -e "${RED}${BOLD}# DISCLAIMER: This script is for Red Hat internal use only${NC}"
+    echo -e "${RED}${BOLD}################################################################################${NC}"
+    echo ""
+    
     print_header "RHOAI Migration Testing Cleanup Script"
     echo -e "${CYAN}This script will clean up all resources created during testing${NC}"
     echo -e "${CYAN}Target namespace: ${YELLOW}$NAMESPACE${NC}"

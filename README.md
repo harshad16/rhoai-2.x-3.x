@@ -1,5 +1,7 @@
 # RHOAI 2.x to 3.x Migration Scripts
 
+> **⚠️ DISCLAIMER: This script is for Red Hat internal use only**
+
 Automated scripts for testing and performing Red Hat OpenShift AI (RHOAI) operator upgrades from version 2.x to 3.x.
 
 ## Overview

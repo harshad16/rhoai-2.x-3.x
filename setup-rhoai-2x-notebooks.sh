@@ -1,6 +1,10 @@
 #!/bin/bash
 
 ################################################################################
+# DISCLAIMER: This script is for Red Hat internal use only
+################################################################################
+
+################################################################################
 # RHOAI 2.x Notebook Setup Script
 # 
 # Purpose: Create test workbenches for RHOAI 2.x to 3.x migration testing
@@ -23,6 +27,7 @@ RED='\033[0;31m'
 GREEN='\033[0;32m'
 YELLOW='\033[1;33m'
 BLUE='\033[0;34m'
+BOLD='\033[1m'
 NC='\033[0m' # No Color
 
 # Configuration variables
@@ -578,6 +583,11 @@ display_access_urls() {
 ################################################################################
 
 main() {
+    echo -e "${RED}${BOLD}################################################################################${NC}"
+    echo -e "${RED}${BOLD}# DISCLAIMER: This script is for Red Hat internal use only${NC}"
+    echo -e "${RED}${BOLD}################################################################################${NC}"
+    echo ""
+    
     print_header "RHOAI 2.x Notebook Setup Script"
     echo -e "${BLUE}This script will create test notebooks for migration testing:${NC}"
     echo -e "  1. Jupyter Notebook"

@@ -1,6 +1,10 @@
 #!/bin/bash
 
 ################################################################################
+# DISCLAIMER: This script is for Red Hat internal use only
+################################################################################
+
+################################################################################
 # RHOAI Migration Verification Script
 # 
 # Purpose: Verify that notebooks have been successfully migrated from 2.x to 3.x
@@ -423,6 +427,11 @@ generate_summary() {
 ################################################################################
 
 main() {
+    echo -e "${RED}${BOLD}################################################################################${NC}"
+    echo -e "${RED}${BOLD}# DISCLAIMER: This script is for Red Hat internal use only${NC}"
+    echo -e "${RED}${BOLD}################################################################################${NC}"
+    echo ""
+    
     print_header "RHOAI Migration Verification"
     echo -e "${CYAN}This script verifies that notebooks have been successfully${NC}"
     echo -e "${CYAN}migrated from RHOAI 2.x to 3.x configuration${NC}"
